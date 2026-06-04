@@ -9,7 +9,7 @@ Arte generativo en tiempo real usando WebGL2 y ruido Simplex 3D. El mouse contro
 
 ## ✨ Live Demo
 
-👉 **[Ver demo en vivo](https://abrahamramoskd.github.io/NOMBRE_DEL_REPO/index.html)**
+👉 **[Ver demo en vivo](https://abrahamramoskd.github.io/webgl-noise-shader/index.html)**
 
 
 ## 🎮 Controles
